@@ -1,0 +1,70 @@
+
+.conteiner {
+    width: 100%;
+    min-width: 0;
+}
+
+.conteudo {
+    background-color: var(--cor-tercearia-escura);
+    margin: 30px;
+    margin-top: 5px;
+    padding: 20px;
+    border-radius: 15px;
+    min-width: 0;
+}
+
+.tituloConteudo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: -20px;
+}
+
+.titulo2 {
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-medio2);
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+.aula {
+    width: 100%;
+    min-width: 0;
+    position: relative;
+    aspect-ratio: 16 / 9;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .conteudo {
+        margin: 20px;
+        margin-top: 5px;
+        padding: 15px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .conteudo {
+        margin: 10px;
+        margin-top: 5px;
+        padding: 12px;
+    }
+
+    .titulo2 {
+        font-size: var(--tamanho-medio1);
+        margin-left: 5px;
+    }
+
+    .slide {
+        border-radius: 8px;
+    }
+}

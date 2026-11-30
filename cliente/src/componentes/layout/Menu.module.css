@@ -1,0 +1,286 @@
+.menu {
+    grid-area: lateral;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+}
+
+.conteiner {
+    background-image: linear-gradient(
+        var(--cor-tercearia-escura),
+        var(--cor-secundaria-escura)
+    );
+
+    box-shadow: 1px 0px 0px var(--cor-primaria-base);
+
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Imagem decorativa */
+.imagem {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    max-width: 190px;
+    max-height: 35%;
+    height: auto;
+
+    object-fit: contain;
+    object-position: bottom left;
+    opacity: 70%;
+    pointer-events: none;
+}
+
+/* Título e subtítulo */
+.bloco_um {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    margin: 0;
+    padding: 15px 5px 0;
+    box-sizing: border-box;
+}
+
+.titulo1 {
+    font-size: var(--tamanho-titulo-pequeno);
+    font-family: var(--fonte-titulo);
+    background-image: linear-gradient(
+        to right,
+        var(--cor-secundaria-base),
+        var(--cor-primaria-base)
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-align: center;
+    margin: 0;
+}
+
+.titulo2 {
+    font-size: var(--tamanho-muito-pequeno);
+    font-family: var(--fonte-base);
+    font-weight: 200;
+    text-align: center;
+    margin: 0;
+}
+
+.texto {
+    font-size: var(--tamanho-pequeno);
+    font-family: var(--fonte-base);
+    font-weight: 200;
+    color: rgba(255, 255, 255, 0.766);
+    text-align: center;
+    margin: 30px 10px;
+}
+
+.itemConteiner {
+    width: 100%;
+}
+
+.item {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 5px 0;
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-family: var(--fonte-base);
+    font-weight: 400;
+    z-index: 2;
+}
+
+.rotulo {
+    color: var(--cor-secundaria-clara);
+    margin-left: 12px;
+    font-size: var(--tamanho-medio1);
+    z-index: 2;
+}
+
+.linha {
+    background-color: rgba(255, 255, 255, 0.121);
+    width: calc(100% - 40px);
+    max-width: 150px;
+    height: 1.7px;
+    margin: 20px;
+    border-radius: 3px;
+}
+
+/* Botão Sobre */
+.botao {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 25px;
+
+    width: calc(100% - 30px);
+    max-width: 190px;
+    box-sizing: border-box;
+
+    background-color: var(--cor-secundaria-escura);
+    padding: 5px 10px;
+    margin: 0;
+
+    border: 1px solid var(--cor-primaria-base);
+    border-radius: 3px;
+    z-index: 3;
+}
+
+.textinho_botao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.texto2 {
+    margin: 0;
+    font-family: var(--fonte-base);
+    font-weight: 500;
+}
+
+.logo {
+    width: 45px;
+    height: auto;
+    margin-left: 10px;
+}
+
+.icone {
+    margin-left: 20px;
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .bloco_um {
+        padding-top: 12px;
+    }
+
+    .titulo1 {
+        font-size: 1.5rem;
+    }
+
+    .texto {
+        margin: 20px 8px;
+    }
+
+    .linha {
+        width: calc(100% - 20px);
+        margin: 10px;
+    }
+
+    .rotulo {
+        font-size: var(--tamanho-pequeno);
+        margin-left: 8px;
+    }
+
+    .icone {
+        margin-left: 10px;
+    }
+
+    .botao {
+        width: calc(100% - 16px);
+        bottom: 15px;
+        padding: 5px;
+    }
+
+    .logo {
+        width: 35px;
+        margin-left: 5px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .conteiner {
+        align-items: center;
+        gap: 15px;
+    }
+
+    .bloco_um {
+        padding: 12px 2px 0;
+    }
+
+    .titulo1 {
+        font-size: 1rem;
+        overflow-wrap: anywhere;
+    }
+
+    .titulo2 {
+        display: none;
+    }
+
+    .texto,
+    .rotulo,
+    .linha {
+        display: none;
+    }
+
+    .itemConteiner {
+        width: 100%;
+    }
+
+    .item {
+        justify-content: center;
+        padding: 10px 0;
+        margin-bottom: 5px;
+    }
+
+    .icone {
+        margin: 0;
+    }
+
+    .botao {
+        flex-direction: column;
+        width: calc(100% - 10px);
+        bottom: 10px;
+        padding: 5px 2px;
+        gap: 3px;
+    }
+
+    .textinho_botao {
+        align-items: center;
+    }
+
+    .texto2 {
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .logo {
+        width: 30px;
+        margin: 0;
+    }
+
+    .imagem {
+        width: 100%;
+        max-width: 100%;
+        max-height: 25%;
+        object-fit: contain;
+        object-position: bottom center;
+    }
+}

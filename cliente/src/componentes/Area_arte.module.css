@@ -1,0 +1,261 @@
+
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+
+    padding: 20px;
+    box-sizing: border-box;
+
+    overflow-y: auto;
+}
+
+.conteinerArea {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 600px;
+
+    box-sizing: border-box;
+
+    background-image: linear-gradient(
+        var(--cor-primaria-escura),
+        var(--cor-secundaria-escura)
+    );
+
+    padding: 20px;
+    gap: 10px;
+
+    border-radius: 50px 0px 50px 0px;
+    box-shadow: 0px -1px 0px var(--cor-primaria-base);
+}
+
+.Campo {
+    accent-color: var(--cor-primaria-base);
+}
+
+.coluna_um {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 1;
+    min-width: 0;
+}
+
+.texto1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: -55px;
+    gap: 0px;
+}
+
+.um {
+    font-family: var(--fonte-base);
+    font-weight: 200;
+    font-size: var(--tamanho-medio2);
+    color: white;
+
+    margin: 0;
+    margin-top: 30px;
+}
+
+.dois {
+    font-family: var(--fonte-titulo);
+    font-size: var(--tamanho-titulo);
+
+    background-image: linear-gradient(
+        to right,
+        var(--cor-secundaria-base),
+        var(--cor-primaria-base)
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    margin-top: -10px;
+}
+
+.texto2 {
+    text-align: justify;
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-medio1);
+    color: white;
+}
+
+.texto3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    gap: 5px;
+    text-align: justify;
+
+    font-family: var(--fonte-base);
+    font-weight: 600;
+    color: white;
+    font-size: var(--tamanho-pequeno);
+}
+
+.quadro {
+    overflow-wrap: break-word;
+}
+
+.coluna_dois {
+    flex: 1;
+    min-width: 0;
+}
+
+.formulario {
+    width: 100%;
+}
+
+.campos3 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    flex: 1 1 70px;
+    min-width: 0;
+    max-width: 90px;
+
+    box-sizing: border-box;
+
+    font-family: var(--fonte-base);
+    font-weight: 400;
+    color: white;
+
+    padding: 10px;
+    font-size: var(--tamanho-pequeno);
+
+    background-color: var(--cor-tercearia-escura);
+    border-radius: 5px;
+    box-shadow: 0px -1px 0px var(--cor-tercearia-base);
+}
+
+.botao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background-image: linear-gradient(
+        to right,
+        var(--cor-secundaria-base),
+        var(--cor-primaria-base)
+    );
+
+    font-family: var(--fonte-base);
+    font-weight: 700;
+    color: var(--cor-primaria-escura);
+
+    border: none;
+
+    height: 30px;
+    width: 100%;
+    max-width: 150px;
+
+    border-radius: 10px;
+
+    margin-top: 20px;
+    margin-bottom: 15px;
+    margin-left: auto;
+
+    cursor: pointer;
+}
+
+.imagem {
+    width: 69px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 700px) {
+    .conteinerArea {
+        flex-direction: column;
+        max-width: 450px;
+        gap: 15px;
+    }
+
+    .texto1 {
+        margin-top: 0;
+        gap: 0;
+    }
+
+    .um {
+        margin-top: 10px;
+    }
+
+    .dois {
+        margin-bottom: 5px;
+    }
+
+    .texto3 {
+        justify-content: center;
+    }
+
+    .conteiner {
+        padding: 10px;
+        justify-content: flex-start;
+    }
+
+    .conteinerArea {
+        padding: 15px;
+        border-radius: 30px 0px 30px 0px;
+    }
+
+    .dois {
+        font-size: clamp(24px, 8vw, 36px);
+    }
+
+    .um {
+        font-size: 16px;
+    }
+
+    .texto2 {
+        font-size: 14px;
+    }
+
+    .texto3 {
+        font-size: 12px;
+    }
+
+    .campos3 {
+        gap: 8px;
+    }
+
+    .campo {
+        flex-basis: 70px;
+        padding: 7px 5px;
+        font-size: 12px;
+    }
+
+    .imagem {
+        width: 60px;
+    }
+
+    .botao {
+        max-width: 100%;
+    }
+}

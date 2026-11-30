@@ -1,0 +1,145 @@
+
+.conteiner {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin-top: -20px;
+}
+
+.cabecalho {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-left: 30px;
+}
+
+.titulo {
+    font-family: var(--fonte-base);
+    color: var(--cor-textos);
+    overflow-wrap: break-word;
+}
+
+.aulas {
+    margin-top: -30px;
+    min-width: 0;
+}
+
+.icone {
+    color: var(--cor-textos);
+    flex-shrink: 0;
+}
+
+.titulo2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 30px;
+    margin-bottom: 0;
+    padding: 5px;
+    border: 1px solid var(--cor-tercearia-clara);
+    background-color: var(--cor-tercearia-base);
+    border-radius: 20px 20px 0 0;
+}
+
+.texto {
+    font-family: var(--fonte-base);
+    font-size: var(--tamanho-titulo-pequeno);
+    font-weight: 500;
+    margin-left: 30px;
+    overflow-wrap: break-word;
+}
+
+.botaoum {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    margin-top: 50px;
+}
+
+.botaodois {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 50px;
+}
+
+.caminho {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px;
+    margin-top: 0;
+    border-radius: 0 0 20px 20px;
+    padding: 50px;
+    box-sizing: border-box;
+    border: 1px solid var(--cor-tercearia-clara);
+    background-color: var(--cor-tercearia-escura);
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .cabecalho {
+        margin-left: 20px;
+    }
+
+    .caminho {
+        padding: 30px;
+        gap: 12px;
+    }
+
+    .botaoum {
+        margin-top: 30px;
+    }
+
+    .botaodois {
+        margin-bottom: 30px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .conteiner {
+        margin-top: -10px;
+    }
+
+    .cabecalho {
+        margin-left: 10px;
+    }
+
+    .aulas {
+        margin-top: -15px;
+    }
+
+    .titulo2 {
+        margin: 15px 10px 0;
+    }
+
+    .texto {
+        margin-left: 10px;
+    }
+
+    .caminho {
+        margin: 0 10px 15px;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .botaoum {
+        max-width: 120px;
+        margin-top: 20px;
+    }
+
+    .botaodois {
+        max-width: 120px;
+        margin-bottom: 20px;
+    }
+}

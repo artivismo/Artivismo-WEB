@@ -1,0 +1,159 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.filtro {
+    width: 100%;
+    min-height: 10vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 0;
+    padding: 15px;
+    border: 2px solid var(--cor-tercearia-clara);
+    background-color: var(--cor-tercearia-base);
+    flex-shrink: 0;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    min-width: 0;
+}
+
+.texto {
+    margin: 3px;
+    text-align: center;
+    font-family: var(--fonte-base);
+    color: var(--cor-tercearia-clara);
+    overflow-wrap: break-word;
+}
+
+.icone {
+    color: var(--cor-tercearia-clara);
+    max-width: 100%;
+}
+
+.posts {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    background-color: var(--cor-secundaria-clara);
+    overflow-y: auto;
+    overflow-x: hidden;
+    gap: 10px;
+    padding: 15px;
+}
+
+.comentario {
+    width: 100%;
+    min-height: 65px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 10px;
+    border: solid .5px var(--cor-primaria-base);
+    background-image: linear-gradient(to right, var(--cor-primaria-escura), var(--cor-secundaria-escura));
+    flex-shrink: 0;
+}
+
+.campo {
+    border-radius: 50px;
+    border: none;
+    margin: 0;
+    padding: 10px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.botao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background-image: linear-gradient(to right, var(--cor-secundaria-base), var(--cor-primaria-base));
+    font-family: var(--fonte-base);
+    font-weight: 700;
+    color: var(--cor-primaria-escura);
+    border: none;
+    border-radius: 50px;
+    padding: 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+    .filtro {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .icone {
+        width: 32px;
+        height: 32px;
+    }
+
+    .texto {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .filtro {
+        justify-content: space-around;
+        gap: 8px;
+        padding: 10px 5px;
+    }
+
+    .item {
+        flex: 0 1 22%;
+    }
+
+    .icone {
+        width: 27px;
+        height: 27px;
+    }
+
+    .texto {
+        font-size: 10px;
+    }
+
+    .posts {
+        padding: 10px;
+    }
+
+    .comentario {
+        min-height: 60px;
+        padding: 8px;
+    }
+
+    .campo {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .botao {
+        padding: 9px;
+    }
+}

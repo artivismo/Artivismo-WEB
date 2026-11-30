@@ -1,0 +1,50 @@
+.conteiner{
+    margin: 30px;
+  
+}
+
+.modulo{
+    display: flex;
+    flex-direction: row;
+    border-radius: 10px;
+    border: 1px solid var(--cor-tercearia-clara);
+    
+}
+
+.nome{
+    margin: 0;
+    font-family: var(--fonte-base);
+    font-weight: 700;
+    font-size: var(--tamanho-medio2);
+    color: var(--cor-tercearia-clara)
+}
+
+.nome2{
+    margin: 0;
+    font-family: var(--fonte-base);
+    font-weight: 500;
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-tercearia-clara)
+}
+
+.icone{
+    color: var(--cor-tercearia-clara);
+}
+
+.caixa{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    background-color: var(--cor-tercearia-base);
+    border-radius: 10px 0px 0px 10px;
+}
+
+.texto{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--cor-tercearia-escura);
+    padding: 10px;
+    width: 100%;
+    border-radius: 0px 10px 10px 0px;
+}

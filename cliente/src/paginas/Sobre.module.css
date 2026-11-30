@@ -1,0 +1,164 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 100%;
+    margin: 0;
+    padding: 20px;
+}
+
+.nome {
+    font-family: var(--fonte-base);
+    font-weight: 400;
+    font-size: var(--tamanho-medio1);
+    color: var(--cor-textos);
+    text-align: center;
+    overflow-wrap: break-word;
+}
+
+.foto {
+    width: 100px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    height: auto;
+    object-fit: cover;
+
+    border-radius: 50%;
+    border: 1px solid var(--cor-primaria-base);
+    flex-shrink: 0;
+}
+
+.titulo {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(1.5rem, 4vw, var(--tamanho-titulo-pequeno));
+
+    background-image: linear-gradient(
+        to right,
+        var(--cor-secundaria-base),
+        var(--cor-primaria-base)
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.participantes {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+    gap: 20px;
+}
+
+.participante {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    flex: 1 1 150px;
+    max-width: 200px;
+    min-width: 0;
+
+    gap: 20px;
+    margin: 0;
+    padding: 20px;
+
+    background-image: linear-gradient(
+        var(--cor-primaria-escura),
+        var(--cor-secundaria-escura)
+    );
+
+    border-radius: 50px 0px 50px 0px;
+    box-shadow: 0px -1px 0px var(--cor-primaria-base);
+
+    box-sizing: border-box;
+}
+
+.texto {
+    width: 100%;
+    max-width: 1000px;
+
+    font-family: var(--fonte-base);
+    font-weight: 200;
+    font-size: clamp(1rem, 2vw, var(--tamanho-medio2));
+
+    text-align: justify;
+    overflow-wrap: break-word;
+
+    margin: 15px 0;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .conteiner {
+        padding: 15px;
+    }
+
+    .participantes {
+        gap: 15px;
+    }
+
+    .participante {
+        flex-basis: 140px;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .foto {
+        width: 85px;
+    }
+
+    .texto {
+        margin: 10px 0;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .conteiner {
+        padding: 12px;
+    }
+
+    .titulo {
+        font-size: 1.5rem;
+        margin: 15px 0;
+    }
+
+    .participantes {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .participante {
+        width: 100%;
+        max-width: 280px;
+        flex: none;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .foto {
+        width: 75px;
+    }
+
+    .nome {
+        font-size: var(--tamanho-pequeno);
+    }
+
+    .texto {
+        font-size: 1rem;
+        margin: 10px 0;
+        padding: 0 5px;
+    }
+}

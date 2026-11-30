@@ -1,0 +1,92 @@
+
+.conteiner {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+    margin: 30px;
+    min-width: 0;
+    background-color: var(--cor-tercearia-escura);
+    border-radius: 5px;
+    border: 1px solid var(--cor-tercearia-clara);
+}
+
+.imagem {
+    width: 220px;
+    max-width: 35%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.texto2 {
+    font-family: var(--fonte-base);
+    margin: 0;
+    margin-left: 30px;
+    color: var(--cor-tercearia-clara);
+    overflow-wrap: break-word;
+}
+
+.botao {
+    background-color: var(--cor-primaria-base);
+    font-family: var(--fonte-base);
+    font-weight: 700;
+    color: var(--cor-primaria-escura);
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .conteiner {
+        padding: 25px;
+        margin: 20px;
+    }
+
+    .imagem {
+        width: 180px;
+    }
+
+    .texto2 {
+        margin-left: 15px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .conteiner {
+        flex-direction: column;
+        padding: 15px;
+        margin: 10px;
+        gap: 10px;
+    }
+
+    .imagem {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .texto {
+        width: 100%;
+    }
+
+    .texto2 {
+        margin-left: 0;
+    }
+
+    .botao {
+        max-width: 100%;
+        margin: 15px 0 0;
+    }
+}

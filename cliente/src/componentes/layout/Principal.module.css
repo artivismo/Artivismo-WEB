@@ -1,0 +1,37 @@
+.gridConteiner {
+    display: grid;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    gap: 2px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    grid-template-columns: 180px minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-areas: "lateral conteudo";
+}
+
+.gridConteiner > :last-child {
+    grid-area: conteudo;
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Tablets */
+@media (max-width: 800px) {
+    .gridConteiner {
+        grid-template-columns: 140px minmax(0, 1fr);
+    }
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .gridConteiner {
+        grid-template-columns: 90px minmax(0, 1fr);
+    }
+}

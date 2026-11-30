@@ -1,0 +1,161 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1100px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.icone {
+    color: var(--cor-textos);
+}
+
+.titulo2 {
+    font-family: var(--fonte-base);
+    color: var(--cor-textos);
+    font-size: var(--tamanho-titulo-pequeno);
+    font-weight: 700;
+}
+
+.texto {
+    font-family: var(--fonte-base);
+    font-weight: 700;
+}
+
+.editarPerfil {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: 0;
+    padding: 10px;
+}
+
+.imagemPerfil {
+    width: 120px;
+    max-width: 25%;
+    height: auto;
+    margin-top: -45px;
+    border: 7px solid var(--cor-tercearia-clara);
+    border-radius: 50%;
+}
+
+.imagem {
+    width: 100%;
+    height: auto;
+}
+.cabecalhoPerfil {
+    display: flex;
+    flex-direction: column;
+    padding: 0 5px 2px;
+    min-height: 150px;
+    border-radius: 20px 20px 0 0;
+    background-color: var(--cor-tercearia-escura);
+    overflow: hidden;
+}
+
+.dadosPerfil {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding: 0 20px 20px;
+    border-radius: 0 0 20px 20px;
+    background-color: var(--cor-tercearia-escura);
+}
+
+.informacoes {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+.informacaoGrande {
+    font-family: var(--fonte-base);
+    font-weight: 800;
+    font-size: var(--tamanho-medio3);
+    margin: 20px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.informacaoPequena1 {
+    font-family: var(--fonte-base);
+    font-weight: 200;
+    color: var(--cor-textos);
+    font-size: var(--tamanho-medio2);
+    margin: 10px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.informacaoPequena2 {
+    font-family: var(--fonte-base);
+    font-weight: 200;
+    font-size: var(--tamanho-pequeno);
+    color: var(--cor-textos);
+    margin: 10px 0 0;
+}
+
+.informacaoGrande2 {
+    font-family: var(--fonte-base);
+    font-weight: 800;
+    color: var(--cor-textos);
+    font-size: var(--tamanho-titulo);
+    margin: 0;
+   
+}
+
+.imagemArte {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.areaEscolhida {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* Tablets e celulares */
+@media (max-width: 700px) {
+    .conteiner {
+        padding: 15px;
+    }
+
+    .dadosPerfil {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .imagemPerfil {
+        width: 100px;
+        max-width: 30%;
+        margin-top: -35px;
+    }
+
+    .areaEscolhida {
+        width: 100%;
+    }
+
+    .imagemArte {
+        max-width: 100%;
+    }
+}
+
+/* Celulares pequenos */
+@media (max-width: 400px) {
+    .dadosPerfil {
+        padding: 0 15px 20px;
+    }
+
+    .informacaoGrande2 {
+        font-size: var(--tamanho-medio3);
+    }
+
+    .informacaoPequena1 {
+        font-size: var(--tamanho-pequeno);
+    }
+}
