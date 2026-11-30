@@ -40,9 +40,8 @@ As informações cadastrais do usuário estarão disponíveis na página de perf
 * **Telefone de contato**
 
 Esses dados aparecem um embaixo do outro respectivamente, será exibida também a **Área Artística** escolhida, que aparece ao lado dos outros dados. Além disso, o usuário poderá alterar esse dados caso queira, basta clicar em **editar perfil**, após a alteração clicar em **salvar** e os novos dados serão exibidos na página.
-> Observação: Esse projeto se encontra em construção e não foi finalizado. O perfil também exibe uma foto de perfil e uma imagem de banner acima dos dados cadastrais, essas imagens serão alteráveis na página de **alterar perfil**, assim como os outros dados.
 
-##Sistema de progresso 
+## Sistema de progresso 
 
 Para o funcionamento do sistema de progresso, foi necessária a criação de mais um dado do usuário no banco do firestore, que será o "progresso", esse dado não é fornecido pelo usuário, mas se altera ao decorrer do caminho artístico. Assim que o usuário cria sua conta, o progresso inicial armazenado será "0" e apenas o primeiro módulo do curso estará disponível, quando o usuário acessa aulas comuns, esse progresso não se altera, mas quando o usuário acessa a última aula de cada módulo, o progresso se alterará para um número maior que o anterior, assim, por meio de condicionais, o próximo módulos estará disponível após a atualização da página, assim sucessivamente até o certificado de conclusão do curso.
 
