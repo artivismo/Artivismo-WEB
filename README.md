@@ -22,9 +22,6 @@ A autenticação dos usuários é feita apartir da vinculação do projeto com u
 
 Os módulos e aulas com conteúdos artísticos serão exibidos de acordo com a área artística escolhida pelo usuário na hora do cadastro, essa informação será guardada e por meio de condicionais, irá encaminhar o usuário para a tela de módulos correspondente á área artística escolhida. Dentro de cada tela inicial, existiram aproximadamente seis módulos de conteúdo e um certificado, que estarão bloqueados ou disponíveis. Tanto as aulas, quanto o certificado serão exibidos por meio de slides em pdf, que poderão ser baixados ou imprimidos caso o usuário queira.
 
-> Observação: Esse projeto se encontra em construção e não foi finalizado. A funcionalidade dos módulos irá seguir um sistema de progresso, cujo cada módulo irá passar de **bloqueado**, onde o usuário não consegue acessar o caminho artístico, ou **disponível**, que tornará possível o acesso ao caminho de aulas, conforme o usuário termina um módulo, desbloqueia o próximo. Ao final de todas as aulas, o usuário terá acesso ao certificado e poderá vizualizar ou imprimi-lo.
-
-
 ### Fórum
     A seção Fórum do site foi desenvolvida com o auxílio da Biblioteca Socket.Io e o framework Express. 
    **Biblioteca SOCKET.IO**
@@ -44,7 +41,10 @@ As informações cadastrais do usuário estarão disponíveis na página de perf
 
 Esses dados aparecem um embaixo do outro respectivamente, será exibida também a **Área Artística** escolhida, que aparece ao lado dos outros dados. Além disso, o usuário poderá alterar esse dados caso queira, basta clicar em **editar perfil**, após a alteração clicar em **salvar** e os novos dados serão exibidos na página.
 > Observação: Esse projeto se encontra em construção e não foi finalizado. O perfil também exibe uma foto de perfil e uma imagem de banner acima dos dados cadastrais, essas imagens serão alteráveis na página de **alterar perfil**, assim como os outros dados.
- 
+
+##Sistema de progresso 
+
+Para o funcionamento do sistema de progresso, foi necessária a criação de mais um dado do usuário no banco do firestore, que será o "progresso", esse dado não é fornecido pelo usuário, mas se altera ao decorrer do caminho artístico. Assim que o usuário cria sua conta, o progresso inicial armazenado será "0" e apenas o primeiro módulo do curso estará disponível, quando o usuário acessa aulas comuns, esse progresso não se altera, mas quando o usuário acessa a última aula de cada módulo, o progresso se alterará para um número maior que o anterior, assim, por meio de condicionais, o próximo módulos estará disponível após a atualização da página, assim sucessivamente até o certificado de conclusão do curso.
 
 ## Como executar (Pré-requisitos)
 * Instalar o Node.js na sua máquina
